@@ -1,4 +1,4 @@
-# Overview
+# What and Why?
 
 At our church, our logistics are essentially driven by Google docs. Namely, by tons of spreadsheets on Google drive. I think we do things this way because of the following main reasons:
 
