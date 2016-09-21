@@ -15,4 +15,13 @@ Note: we do not necessarily have to treat all of these as separate items, and in
 
 Now, these are the extremely high-level features of the Logis project. We will now explain these features with more granularity in the following sections.
 
-## 2. Centralized
+## Centralized Maintenance of Logistics Items
+Logis needs to be the one-stop-shop for logistics specifications. Unfortunately, there are a large variety of logistics needs and tasks out there that we need to account for. Because of this, the underlying formulation of what a task should be needs to be carefully considered.
+
+The current, most popular logistics needs are:
+* Event planning
+* Rotations
+* Babysitting
+* Shopping/loading lists
+
+### Logistic Item Model
